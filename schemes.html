@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gram-Seva | Schemes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Gram<span>Seva</span></div>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="schemes.html" class="active">Find Schemes</a></li>
+            <li><a href="about.html">Help</a></li>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <h2 class="section-title">Scheme Repository</h2>
+        
+        <div style="text-align: center; margin-bottom: 1rem;">
+            <p style="margin-bottom: 10px; color: #666;">Can't find what you need? Search for any scheme:</p>
+        </div>
+        <div style="max-width: 600px; margin: 0 auto 3rem auto; display: flex; gap: 10px;">
+            <input type="text" id="schemeSearchInput" placeholder="E.g., 'Student Scholarship' or 'Small Business Loan'" style="flex: 1; padding: 12px; border-radius: 4px; border: 1px solid #ccc;">
+            <button class="btn" id="schemeSearchBtn">Search Web</button>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <span style="background: #e1f5fe; color: #0277bd; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">Agriculture</span>
+                <h3 style="margin-top: 10px;">PM-Kisan Samman Nidhi</h3>
+                <p>Income support of ₹6,000 per year for small and marginal farmer families.</p>
+                <button class="btn detail-btn" 
+                    data-title="PM-Kisan Samman Nidhi"
+                    data-info="This scheme provides financial benefit of Rs 6,000 per year, payable in three equal 4-monthly installments of Rs 2,000 each. The fund is transferred directly to the bank accounts of the beneficiaries."
+                    data-query="PM-Kisan Samman Nidhi official website details">
+                    View Details
+                </button>
+            </div>
+
+            <div class="card">
+                <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">Housing</span>
+                <h3 style="margin-top: 10px;">PM Awas Yojana (Urban)</h3>
+                <p>Affordable housing for the urban poor with a target of building 20 million houses.</p>
+                <button class="btn detail-btn" 
+                    data-title="Pradhan Mantri Awas Yojana (Urban)"
+                    data-info="PMAY-U addresses urban housing shortage among the EWS/LIG and MIG categories including the slum dwellers. It ensures a pucca house to all eligible urban households."
+                    data-query="Pradhan Mantri Awas Yojana Urban eligibility and application">
+                    View Details
+                </button>
+            </div>
+
+            <div class="card">
+                <span style="background: #fff3e0; color: #ef6c00; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">Employment</span>
+                <h3 style="margin-top: 10px;">MGNREGA</h3>
+                <p>Guarantees 100 days of wage employment in a financial year to rural households.</p>
+                <button class="btn detail-btn" 
+                    data-title="MGNREGA Scheme"
+                    data-info="The Act provides at least 100 days of guaranteed wage employment in a financial year to every rural household whose adult members volunteer to do unskilled manual work."
+                    data-query="MGNREGA job card details and wages">
+                    View Details
+                </button>
+            </div>
+
+            <div class="card">
+                <span style="background: #fce4ec; color: #c2185b; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">Health</span>
+                <h3 style="margin-top: 10px;">Ayushman Bharat</h3>
+                <p>Provides health cover of ₹5 lakhs per family per year for hospitalization.</p>
+                <button class="btn detail-btn" 
+                    data-title="Ayushman Bharat PM-JAY"
+                    data-info="It is the world's largest health insurance/assurance scheme fully financed by the government. It covers up to 3 days of pre-hospitalization and 15 days post-hospitalization expenses."
+                    data-query="Ayushman Bharat PM-JAY hospital list and card">
+                    View Details
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <div id="detailModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 id="modalTitle" class="modal-title">Scheme Title</h3>
+            <p id="modalBody" class="modal-body">Scheme details go here...</p>
+            <a id="modalLink" href="#" target="_blank" class="google-link-btn">
+                Check Full Details on Google &rarr;
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Gram-Seva Initiative. Empowering Citizens.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
